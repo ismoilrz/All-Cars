@@ -1,0 +1,128 @@
+:root{
+    --fond: Goldman;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+button{
+    cursor: pointer;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.container{
+    width: 100%;
+    max-width: 1400px;
+    margin-inline: auto;
+}
+
+body{
+    background-color: #222;
+}
+
+header{
+    background-image: url("https://mclaren.scene7.com/is/image/mclaren/720S-Coupe_hero:crop-16x9?wid=1920&hei=1080");
+    background-size: cover;
+    background-position: center;
+    border-bottom: 7px solid #ffb300;
+    height: 400px;
+}
+
+.title{
+    width: 100%;
+    height: 100%;
+    background-color: #0009;
+    backdrop-filter: blur(2px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.title button{
+    width: 200px;
+    height: 50px;
+    background-color: #fff9;
+    border: 2px solid #ffb300;
+    border-radius: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    font-size: 20px;
+    font-weight: 700;
+    transition: 0.1s;
+}
+
+.title button:hover{
+    background-color: #000;
+    color: #fff;
+}
+
+.title button:active{
+    transform: translateY(10px);
+}
+
+.title button img{
+    width: 50px;
+    height: 40px;
+}
+
+header h1{
+    font-family: var(--fond);
+    color: #ffb300;
+    font-size: 40px;
+}
+
+main{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding-block: 60px;
+}
+
+.content{
+    border-bottom: 3px solid #ffb300;
+}
+
+.content h1{
+    font-family: var(--fond);
+    color: #fff;
+    text-align: center;
+}
+
+.content p{
+    font-family: var(--fond);
+    text-align:center;
+    color: #a1a1a1;
+    max-width: 550px;
+    margin-top: 20px;
+    padding-bottom: 20px;
+}
+
+footer{
+    height: 400px;
+    width: 100%;
+    border-top: 7px solid #ffb300;
+    background-image: url("https://i.bstr.es/drivingeco/2023/01/Mercedes-AMG-One-Firts-Delivery-Front.jpg");
+    background-position: center;
+    background-size: cover;
+}
+
+.shadow{
+    width: 100%;
+    height: 100%;
+    background-color: #0009;
+}

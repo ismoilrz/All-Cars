@@ -1,0 +1,389 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --fond: Goldman;
+    --info: Marcellus;
+}
+
+button{
+    cursor: pointer;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+body{
+    background-color: #1e1e1e;
+}
+
+aside{
+    overflow: scroll;
+   
+    background-color: #fff1;
+    backdrop-filter: blur(40px);
+    width: 300px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    border-right: 5px solid white;
+}
+
+.menu img{
+    width: 30px;
+    height: 30px;
+    margin-left: 20px;
+}
+
+.menu{
+    margin-top: 20px;
+    justify-content: start;
+    font-size: 20px;
+    height: 70px;
+    border-radius: 100px 0 0 100px;
+}
+
+aside button img{
+    width: 30px;
+    height: 30px;
+}
+
+#btn1 img{
+    width: 40px;
+}
+
+#btn2 img{
+   width: 150px;
+   height: 25px;
+}
+
+#btn4 img{
+    width: 150px;
+    height: 70px;
+}
+
+#btn6 img{
+    height: 50px;
+    width: 60px;
+}
+
+#btn7 img{
+    width: 70px;
+}
+
+#btn8 img{
+    height: 50px;
+    width: 70px;
+}
+#btn9 img{
+    width: 50px;
+    height: 45px;
+}
+
+#btn11 img{
+    width: 50px;
+    height: 40px;
+}
+
+#btn12 img{
+    width:100px;
+    height: 100px;
+}
+#btn13 img{
+    width: 50px;
+    height: 50px;
+}
+#btn14 img{
+    width: 50px;
+}
+#btn15 img{
+    width: 150px;
+    height: 80px;
+
+}
+
+#btn16 img{
+    width: 80px;
+    height: 40px;
+}
+#btn17 img{
+    width: 150px;
+    height: 50px;
+}
+#btn18 img{
+    width: 70px;
+    /* height: 50px; */
+}
+#btn19 img{
+    width: 170px;
+    height: 70px;
+}
+#btn20 img{
+    width: 35px;
+    height: 35px;
+}
+#btn21 img{
+    width: 60px;
+    height: 35px;
+}
+#btn22 img{
+    width: 50px;
+    height: 50px;
+}
+
+aside button{
+    margin-top: 20px;
+    margin-inline: auto;
+    
+    width: 250px;
+    height: 50px;
+    background-color: #0009;
+    backdrop-filter: blur(20px);
+    border: 1px solid #ffb300;
+    border-radius: 50px;
+
+    color: #fff;
+    font-size: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    transition: 0.3s;
+}
+
+aside button:hover{
+    background-color: #000;
+}
+
+aside button:active{
+    transform: translateY(10px);
+    background-color: #fff5;
+}
+
+main{
+    overflow: auto;
+    height: 100vh;
+    position: fixed;
+    left: 300px;
+    top: 0;
+    
+    flex: 1; 
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 40px;
+    padding-block: 50px;
+}
+
+.card{
+    margin-top: 10px;
+    background-color: #fff2;
+    width: 450px;
+    height: 450px;
+    border: 3px solid #ffb300;
+    border-radius: 15px;
+
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card:hover{
+    box-shadow: 2px 1px 20px #ffb300;
+
+}
+
+.card h3{
+    font-size: 20px;
+    color: #fff;
+
+    font-family: var(--fond);
+}
+
+.card button{
+    width: 150px;
+    height: 35px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 900;
+    font-family: var(--fond);
+    background-color: #0009;
+    border: 2px solid #ffb300;
+    border-radius: 5px;
+}
+
+.card button:hover{
+    background-color: #ffb300;
+    border-color: #ffb300;
+    color: #000;
+}
+.card button:active{
+    background-color: #fff;
+}
+
+.card img{
+    width: 100%;
+  height: 80%;
+  object-fit: contain;
+}
+
+.modal{
+    width: 100%;
+    height: auto;
+    background-color: #1b1b1b;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.modal h1{
+    font-size: 40px;
+    color: #fff;
+    text-align: center;
+    padding-block: 30px;
+    font-family: var(--fond);
+
+    animation: t 3s;
+}
+
+@keyframes t {
+    0%{transform: translateY(-1000px);}
+    100%{transform: translate(0);}
+}
+
+.modal p{
+    color: #aaaaaa;
+    max-width: 1300px;
+    text-align: center;
+    margin-inline: auto;
+    padding-bottom: 40px;
+    border-bottom: 2px solid #ffb300;
+    font-family: var(--fond);
+    font-size: 24px;
+    animation: sc 0.7s;
+}
+
+@keyframes sc {
+    0%{transform: scale(0.1);}
+    100%{transform: scale(1);}
+}
+
+.parInfo h3{
+    font-family: var(--fond);
+    font-size: 25px;
+    color: #ffb300;
+    padding-block: 50px 20px;
+    margin-left: 70px;
+    animation: h3 2.5s;
+}
+
+@keyframes h3{
+    0%{transform: translateX(-2000px);}
+    100%{transform: translateX(0);}
+}
+
+.parInfo h5{
+    margin-top: 5px;
+    font-family: var(--info);
+    color: #ffffff;
+    width: 300px;
+    border-block: 1px solid #ffb300;
+    font-size: 18px;
+    margin-left: 100px;
+    padding: 10px;
+    animation: h5 1s;
+}
+
+@keyframes h5 {
+    0%{transform: translateX(-2000px);}
+    100%{transform: translateX(0);}
+}
+
+.parInfo h5:hover{
+    border-color: #fff;
+    color: #ffb300;
+}
+
+.modal img{
+    /* margin-top: 70px; */
+    width: 400px;
+    height: 250px;
+    border-radius: 10px;
+}
+.modal img:hover{
+    box-shadow: 2px 2px 2px 5px #ffb300;
+}
+
+.exit{
+    background-color: transparent;
+    border: 5px solid #ffb300;
+    color: #fff;
+    font-size: 30px;
+    font-weight: 900;
+    margin-left: 50%;
+    transform: translateX(-50%);
+    width: 400px;
+    height: 90px;
+    margin-block: 50px 100px;
+    border-radius: 50px 0 50px 0;
+}
+
+.exit:hover{
+    background-color: #ffb300;
+    color: #000;
+}
+
+.exit:active{
+    background-color: #000;
+    color: #fff;
+}
+
+.infoImg{
+    width: 100%;
+    height: 600px;
+    background-color: #000000;
+    margin-top: 70px;
+    border-block: 4px solid #ffb300;
+
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.par{
+    display: flex;
+    gap: 250px;
+
+}
+
+.system{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 600px;
+}
+
+.system h1{
+    font-family: var(--info);
+    font-size: 200px;
+    font-weight: 400;
+    color: red;
+    animation: l 1.5s;
+}
+
+@keyframes l {
+    0%{transform: translateX(2000px);}
+    100%{transform: translateY(0);}
+}

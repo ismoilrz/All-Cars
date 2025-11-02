@@ -1,0 +1,152 @@
+:root{
+    --fond: Goldman;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+button{
+    cursor: pointer;
+}
+
+.container{
+    width: 100%;
+    max-width: 1400px;
+    margin-inline: auto;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 95vh;
+}
+
+.bg__vid{
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    width: 100% ;
+    height: 100vh;
+    overflow: hidden;
+    object-fit: cover;
+}
+
+.shadow__in{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #0009;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.spinder{
+    width: 500px;
+    height: 500px;
+    border-radius: 1000%;
+    box-shadow: 0 0 40px #00c3ff;
+    background-image: conic-gradient(#0009 70%,  rgb(0, 183, 255));
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin{
+    0%{transform: rotate(0);}
+    100%{transform: rotate(360deg);}
+}
+
+.wrap{
+    width: 430px;
+    height: 430px;
+    background-color: #fff1;
+    backdrop-filter: blur(50px);
+    padding: 20px;
+    border-radius: 1000%;
+
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+}
+
+
+
+.wrap h1{
+    font-family: var(--fond);
+    text-align: center;
+    color: #fff;
+}
+.wrap input{
+    font-family: var(--fond);
+    width: 200px;
+    height: 40px;
+    background-color: #0009;
+    border: 1px solid #00a6ff;
+    border-radius: 50px;
+    padding-left: 20px;
+    color: #fff;
+    margin-inline: auto;
+}
+
+.wrap input::placeholder{
+    font-family: var(--fond);
+    color: #fff;
+}
+
+.btns button{
+    font-family: var(--fond);
+    width: 80px;
+    height: 50px;
+    background-color: #0009;
+    border: 2px solid #00c8ff;
+    border-radius: 50px 0 0 50px;
+    color: #00c8ff;
+    font-weight: 800;
+}
+.btns a button{
+    border-color: red;
+    border-radius: 0 50px 50px 0;
+    color: red;
+}
+
+.btns button:hover{
+    border: 3px solid #fff;
+    color: #fff;
+}
+.btns button:active{
+    border: 3px solid #000;
+    color: #000;
+}
+
+#passwordTxt{
+    text-align: center;
+    color: red;
+    font-family: var(--fond);
+    max-width: 200px;
+}
+.emailTxt{
+    text-align: center;
+    color: red;
+    font-family: var(--fond);
+}
+
+
